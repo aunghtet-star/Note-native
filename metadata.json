@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Note Taker",
+  "description": "A mobile-first note-taking web application powered by React and Tailwind CSS, featuring AI-powered summarization with the Gemini API. All notes are saved locally in your browser.",
+  "requestFramePermissions": []
+}
